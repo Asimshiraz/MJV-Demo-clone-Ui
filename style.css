@@ -1,0 +1,325 @@
+* {
+    padding: 0%;
+    margin: 0%;
+    color: #fff;
+}
+
+body {
+    background-color: #000000;
+}
+
+header {
+    background-color: #000000;
+    height: 80px;
+    width: 100%;
+    top: 0%;
+    left: 0%;
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+}
+
+.web-name {
+    padding: 10px;
+    font-weight: 800;
+    font-size: 40px;
+    font-family: sans-serif;
+}
+
+.tabs {
+    padding: 30px;
+    font-size: 20px;
+}
+
+.tabs a {
+    padding: 15px;
+    font-family: sans-serif;
+    text-decoration: none;
+}
+
+.blog-svg {
+    height: 20px;
+    margin-left: 5px;
+}
+
+.header-button {
+    background-color: #151515;
+    border: 1px solid rgb(53, 53, 53);
+    border-radius: 7px;
+    font-family: Arial;
+    margin: 15px;
+    font-size: 20px;
+    height: 50px;
+    width: 170px;
+    
+
+}
+
+.services-section {
+    margin-top: 100px;
+    padding: 20px;
+}
+
+.services-name {
+    letter-spacing: 5px;
+    font-weight: lighter;
+    font-size: 15px;
+    font-family: sans-serif;
+    margin-bottom: 20px;
+}
+
+.services-note {
+    font-family: sans-serif;
+    padding-bottom: 20px;
+}
+
+.services-lorem {
+    font-family: sans-serif;
+    opacity: 0.9;
+    font-weight: 100;
+    padding-bottom: 20px;
+}
+
+.services-button {
+    background-color: #151515;
+    padding: 0;
+    border: 1px solid rgb(53, 53, 53);
+    border-radius: 7px;
+    height: 50px;
+    width: 230px;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.all-box {
+    display: flex;
+    justify-content: space-between;
+    margin: 0%;
+    flex-wrap: wrap;
+}
+
+.box-container {
+    border: 1px solid rgb(53, 53, 53);
+    height: 260px;
+    width: 32%;
+    margin: 5px;
+    border-radius: 10px;
+}
+
+.box-icon {
+    height: 30px;
+    padding: 10px;
+    margin: 25px 20px;
+    border: 1px solid #fff;
+    border-radius: 4px;
+}
+
+.box-name {
+    font-weight: 100;
+    padding: 0px 15px;
+    font-family: sans-serif;
+    font-size: 27px;
+}
+
+.box-lorem {
+    font-family: sans-serif;
+    font-weight: 100;
+    padding: 10px 15px;
+    opacity: 0.8;
+    font-size: 15px;
+    padding-bottom: 20px;
+}
+
+.box-button {
+    text-decoration: none;
+    padding: 0px 15px;
+    font-size: 20px;
+}
+
+.box-svg {
+    height: 15px;
+    margin-left: 10px;
+    margin-top: 10px;
+
+}
+
+.contact-section {
+    margin-top: 80px;
+    padding: 20px;
+    padding-left: 80px;
+}
+
+.contact-name {
+    letter-spacing: 5px;
+    font-weight: lighter;
+    font-size: 15px;
+    font-family: sans-serif;
+    margin-bottom: 20px;
+}
+
+.contact-note {
+    font-family: sans-serif;
+    font-size: 50px;
+    padding-bottom: 20px;
+}
+
+.contact-lorem {
+    font-family: sans-serif;
+    font-weight: 100;
+    padding-bottom: 40px;
+    font-size: 20px;
+}
+
+.contact-label {
+    font-size: 17px;
+    font-family: sans-serif;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.contact-input {
+    background-color: #000000;
+    border: 1px solid rgb(53, 53, 53);
+    border-radius: 5px;
+    padding: 15px;
+    font-size: 15px;
+    width: 500px;
+    margin-bottom: 20px;
+}
+
+.contact-input:focus {
+    outline: none;
+    border: 2px solid #005ff8;
+}
+
+.message {
+    background-color: #000000;
+    border: 1px solid rgb(53, 53, 53);
+    border-radius: 5px;
+    padding: 15px;
+    font-size: 15px;
+    width: 500px;
+
+    font-family: sans-serif;
+}
+
+.message:focus {
+    outline: none;
+    border: 2px solid #005ff8;
+}
+
+.message-button {
+    background-color: #151515;
+    border: 1px solid rgb(53, 53, 53);
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 20px;
+    width: 530px;
+    font-size: 15px;
+    font-weight: 600;
+
+}
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+}
+.contact-container img {
+    height: 400px;
+  width: 6 00px;
+  border-radius: 10px;
+  margin-right: 40px;
+
+}
+
+
+.artical-container {
+    background-color: #151515;
+    border: 1px solid none;
+    height: 100px;
+    width: 90%;
+    margin: 20px 80px;
+    padding: 40px;
+    display: flex;
+    margin-bottom: 100px;
+    
+}
+.artical-text{
+    font-family: sans-serif;
+    font-weight: 100;
+    padding-bottom: 20px;
+    font-size: 30px;
+}
+.artical-lorem{
+    font-family: sans-serif;
+    font-weight: 100;
+}
+.artical-email{
+margin: 20px 0px 0px 30px;
+  background-color:#000000;
+   border: 1px solid rgb(53, 53, 53);
+   border-radius: 8px;
+   font-size: 20px;
+   width: 300px;
+   height: 20px;
+   padding: 20px;
+}
+.artical-button{
+  background-color:#ffffff;
+  color: #000000;
+   border: 1px solid rgb(53, 53, 53);
+   border-radius: 8px;
+ margin: 20px 0px 0px 10px;
+  height: 60px;
+  width: 150px;
+  font-size: 15px 
+   
+}
+.getintouch-section{
+    background-color: #ffffff;
+    height: 400px;
+    padding: 50px;
+    text-align: center;
+}
+.getintouch-section h1{
+    color: #000000;
+    text-align: center;
+    font-family: sans-serif;
+    font-weight: 600;
+    font-size: 50px;
+    margin-bottom: 50px;
+}
+.getintouch-section button{
+  background-color: #000000;
+  height: 50px;
+  width: 200px;
+  font-size: 17px;
+  border-radius: 10px;
+}
+ .connect {
+  background-color: #fff;
+  color: #000;
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px;
+}
+
+.connect a {
+  color: #000;
+  text-decoration: none;
+  font-size: 18px;
+  font-family: sans-serif;
+}
+
+.social-icons a {
+  margin-left: 20px;
+}
+
+.social-icons img {
+  height: 25px;
+  width: 25px;
+}
+
